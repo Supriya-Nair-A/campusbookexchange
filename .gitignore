@@ -1,0 +1,22 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment / local overrides
+.env
+.env.local
+
+# Keep JDBC driver JAR so Tomcat deployment works out of the box
+!admin-portal/WEB-INF/lib/*.jar
